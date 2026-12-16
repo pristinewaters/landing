@@ -3,32 +3,66 @@
   <url>
     <loc>https://www.pristinewaters.cl/</loc>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.pristinewaters.cl/policies.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://www.pristinewaters.cl/fly-fishing-punta-arenas</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.pristinewaters.cl/journal.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://www.pristinewaters.cl/tierra-del-fuego-sea-run-brown-trout</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.pristinewaters.cl/journal-when-the-line-comes-tight.html</loc>
-    <changefreq>yearly</changefreq>
+    <loc>https://www.pristinewaters.cl/cruise-shore-excursion-punta-arenas</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.pristinewaters.cl/torres-del-paine-fly-fishing</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.pristinewaters.cl/about</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.pristinewaters.cl/journal-fishing-to-belong.html</loc>
-    <changefreq>yearly</changefreq>
+    <loc>https://www.pristinewaters.cl/journal</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.pristinewaters.cl/journal-rio-grande-tierra-del-fuego.html</loc>
-    <changefreq>yearly</changefreq>
+    <loc>https://www.pristinewaters.cl/journal-when-the-line-comes-tight</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.pristinewaters.cl/journal-fishing-to-belong</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.pristinewaters.cl/journal-rio-grande-tierra-del-fuego</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.pristinewaters.cl/gallery</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.pristinewaters.cl/policies</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.pristinewaters.cl/contact</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
