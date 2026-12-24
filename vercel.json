@@ -1,4 +1,121 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/fly-fishing-punta-arenas.html",
+      "destination": "/fly-fishing-punta-arenas",
+      "permanent": true
+    },
+    {
+      "source": "/tierra-del-fuego-sea-run-brown-trout.html",
+      "destination": "/tierra-del-fuego-sea-run-brown-trout",
+      "permanent": true
+    },
+    {
+      "source": "/cruise-shore-excursion-punta-arenas.html",
+      "destination": "/cruise-shore-excursion-punta-arenas",
+      "permanent": true
+    },
+    {
+      "source": "/torres-del-paine-fly-fishing.html",
+      "destination": "/torres-del-paine-fly-fishing",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/journal.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/gallery.html",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/policies.html",
+      "destination": "/policies",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/journal-when-the-line-comes-tight.html",
+      "destination": "/journal-when-the-line-comes-tight",
+      "permanent": true
+    },
+    {
+      "source": "/journal-fishing-to-belong.html",
+      "destination": "/journal-fishing-to-belong",
+      "permanent": true
+    },
+    {
+      "source": "/journal-rio-grande-tierra-del-fuego.html",
+      "destination": "/journal-rio-grande-tierra-del-fuego",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/fly-fishing-punta-arenas",
+      "destination": "/fly-fishing-punta-arenas.html"
+    },
+    {
+      "source": "/tierra-del-fuego-sea-run-brown-trout",
+      "destination": "/tierra-del-fuego-sea-run-brown-trout.html"
+    },
+    {
+      "source": "/cruise-shore-excursion-punta-arenas",
+      "destination": "/cruise-shore-excursion-punta-arenas.html"
+    },
+    {
+      "source": "/torres-del-paine-fly-fishing",
+      "destination": "/torres-del-paine-fly-fishing.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/journal",
+      "destination": "/journal.html"
+    },
+    {
+      "source": "/gallery",
+      "destination": "/gallery.html"
+    },
+    {
+      "source": "/policies",
+      "destination": "/policies.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/journal-when-the-line-comes-tight",
+      "destination": "/journal-when-the-line-comes-tight.html"
+    },
+    {
+      "source": "/journal-fishing-to-belong",
+      "destination": "/journal-fishing-to-belong.html"
+    },
+    {
+      "source": "/journal-rio-grande-tierra-del-fuego",
+      "destination": "/journal-rio-grande-tierra-del-fuego.html"
+    }
+  ]
 }
